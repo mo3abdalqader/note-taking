@@ -2,21 +2,21 @@
 
 | Field         | Value                                     |
 | ------------- | ----------------------------------------- |
-| Session Date  | 2026-07-20                                |
+| Session Date  | 2026-07-24                                |
 | Group Code    | ALX5-DAT3-S3                              |
 | Session Code  | Python - S002                             |
 | Session Title | Git & GitHub & Python Virtual Environment |
-| Note-taker    | Waleed Mouhammed                          |
+| Note-taker    | mohamed muhmoud abd al qader                        |
 
 ## Main Topics Discussed
 
-- *(Topic 1)*
+- *(git and git hub)*
 - *(Topic 2)*
 - *(Topic 3)*
 
 ## Notes
 
-### *(Topic Name)*
+### *(Top hhddj)*
 
 *(Details, explanations, code snippets, diagrams, examples discussed.)*
 
